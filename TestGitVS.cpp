@@ -5,7 +5,7 @@
 
 int main()
 {
-    std::cout << "Je suis Iroman!\n";
+    std::cout << "Je suis Peter Parker l'aregner sympa du quartier\n";
 }
 
 // Exécuter le programme : Ctrl+F5 ou menu Déboguer > Exécuter sans débogage
